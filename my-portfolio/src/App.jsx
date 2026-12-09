@@ -205,7 +205,7 @@ function Hero({ clock }) {
                 ['$', 'npm test'],
                 ['>', 'unit · every level solved in Python and JavaScript'],
                 ['>', 'playwright e2e · security suites · DOM sink check'],
-                ['ok', '1,500+ passed'],
+                ['ok', '1,700+ passed'],
               ]}
             />
           </motion.div>
