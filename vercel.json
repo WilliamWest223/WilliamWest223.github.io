@@ -1,4 +1,8 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd my-portfolio && npm ci",
+  "buildCommand": "cd my-portfolio && npm run build",
+  "outputDirectory": "my-portfolio/dist",
   "redirects": [
     {
       "source": "/",
