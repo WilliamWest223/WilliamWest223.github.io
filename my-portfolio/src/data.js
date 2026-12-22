@@ -88,7 +88,7 @@ export const FLAGSHIPS = [
       'Shared types generated from the schema keep both clients in lock-step.',
     ],
     decision: 'Access control lives in the database, not the UI. Student, venue and admin tiers are enforced with Postgres Row Level Security, and a chaos-test suite attacks that boundary on purpose.',
-    numbers: [['TypeScript', '3,574 lines'], ['Source files', '45'], ['SQL migrations', '1']],
+    numbers: [['TypeScript', '3,720 lines'], ['Source files', '46'], ['SQL migrations', '2']],
     proof: 'The database itself refuses to leak data a role should not see.',
     stack: 'TypeScript, Next.js 16, React Native (Expo), Supabase, Postgres, Vitest',
     links: [{ label: 'Read the code', href: 'https://github.com/WilliamWest223/partytown' }],
