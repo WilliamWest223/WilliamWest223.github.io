@@ -7,22 +7,34 @@ University of South Carolina.
 
 ## Built with
 
-React 19 + Vite, deployed via GitHub Pages.
+React 19, Vite and Motion. Deployed to GitHub Pages by
+`.github/workflows/deploy.yml` on every push to `main`. The root `vercel.json`
+only redirects the old Vercel URL to the Pages site.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Build
+## Build and lint
 
 ```bash
 npm run build
+npm run lint
 ```
 
 ## Structure
 
-Single-page app with section components in `src/`: `Hero`, `About`, `Projects`,
-`Contact`, plus `Navbar` and `Footer`. Styling lives in `src/App.css`.
+A single-page app in `src/`:
+
+- `data.js`: all site content (projects, numbers, timeline). Edit this file to
+  change what the page says.
+- `App.jsx`: the page layout and components.
+- `index.css`: all styling.
+- `main.jsx`: entry point.
+- `assets/`: project screenshots; `public/`: favicon and resume PDF.
+
+Project figures in `data.js` should be re-measured against the linked repos
+before they are changed.
