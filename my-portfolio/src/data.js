@@ -88,7 +88,7 @@ export const FLAGSHIPS = [
       'Shared types generated from the schema keep both clients in lock-step.',
     ],
     decision: 'Access control lives in the database, not the UI. Student, venue and admin tiers are enforced with Postgres Row Level Security, and a chaos-test suite attacks that boundary on purpose.',
-    numbers: [['TypeScript', '9,524 lines'], ['Source files', '92'], ['SQL migrations', '6']],
+    numbers: [['TypeScript', '3,720 lines'], ['Source files', '46'], ['SQL migrations', '2']],
     proof: 'The database itself refuses to leak data a role should not see.',
     stack: 'TypeScript, Next.js 16, React Native (Expo), Supabase, Postgres, Vitest',
     links: [{ label: 'Read the code', href: 'https://github.com/WilliamWest223/partytown' }],
@@ -99,12 +99,12 @@ export const FLAGSHIPS = [
 export const INDEX = [
   {
     id: 'lewis-lawn-care', name: 'Lewis Lawn Care', meta: 'Paid client · Jul 2026', picture: 'lawncare',
-    body: 'Marketing and booking site shipped solo for a paying lawn-care client in Columbia, SC: instant-quote calculator, a booking flow whose server rejects double-bookings, and a password-protected admin dashboard. 1,487 lines, 7 pages, 5 API routes.',
+    body: 'Marketing and booking site shipped solo for a paying lawn-care client in Columbia, SC: instant-quote calculator, a booking flow whose server rejects double-bookings, and a password-protected admin dashboard. 7 pages, 5 API routes.',
     links: [{ label: 'Visit site', href: 'https://lawncare-com-iota.vercel.app' }, { label: 'Code', href: 'https://github.com/WilliamWest223/lawncare.com' }],
   },
   {
-    id: 'method-men', name: 'Interview Prep MM', meta: '5-person team · 2026', readout: [['tests', '300'], ['java', '11,816 lines'], ['commits', '212 (team)'], ['team', '5 people']],
-    body: 'Technical-interview practice platform, CSCE 247. I authored the core domain model the team built on; my JUnit suites caught three real defects before the demo. 300 tests, 11,816 lines of Java, 212 team commits.',
+    id: 'method-men', name: 'Interview Prep MM', meta: '5-person team · 2026', readout: [['tests', '300'], ['java', '11,829 lines'], ['commits', '209 (team)'], ['team', '5 people']],
+    body: 'Technical-interview practice platform, CSCE 247. I authored the core domain model the team built on; my JUnit suites caught three real defects before the demo. 300 tests, 11,829 lines of Java, 209 team commits.',
     links: [{ label: 'Watch demo', href: 'https://youtu.be/7nblbT_5eB0' }, { label: 'Code', href: 'https://github.com/WilliamWest223/method_men_interview_prep' }],
   },
   {
