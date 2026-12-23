@@ -123,9 +123,9 @@ export const INDEX = [
     links: [{ label: 'Visit site', href: 'https://airegulationadvocacy.vercel.app' }],
   },
   {
-    id: 'calctutor', name: 'CalcTutor & ChemTutor', meta: 'Zero dependencies · Sep 2026', readout: [['lessons', '27'], ['dependencies', '0'], ['network', 'offline']],
-    body: 'Offline drill apps for Calc II and Chem that diagnose the exact mistake behind a wrong answer and resurface it on a spaced schedule. 27 lessons dated to the live lecture calendar.',
-    links: [{ label: 'Code', href: 'https://github.com/WilliamWest223/calctutor' }],
+    id: 'calctutor', name: 'CalcTutor & ChemTutor', meta: 'Nothing to install · Sep 2026', readout: [['calc lessons', '27'], ['chem lessons', '114'], ['flashcards', '799'], ['account', 'none']],
+    body: 'Two free study apps for Calc II and General Chemistry I and II. CalcTutor names the mistake behind a wrong answer and brings missed problems back on a schedule. ChemTutor adds step-by-step calculators and spaced flashcards. Progress stays in the browser.',
+    links: [{ label: 'Open CalcTutor', href: 'https://williamwest223.github.io/calctutor-app/' }, { label: 'Open ChemTutor', href: 'https://williamwest223.github.io/chemtutor-app/' }, { label: 'CalcTutor code', href: 'https://github.com/WilliamWest223/calctutor-app' }, { label: 'ChemTutor code', href: 'https://github.com/WilliamWest223/chemtutor-app' }],
   },
   {
     id: 'brainrot', name: 'BrainRot StoryTutor', meta: 'Browser-native · Jan 2026', readout: [['canvas', '1080×1920'], ['frame rate', '30 fps'], ['beats', 'TF-IDF, no LLM required']],
