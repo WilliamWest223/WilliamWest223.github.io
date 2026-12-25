@@ -21,7 +21,7 @@ export const PICTURES = {
 
 // Hero proof. `nights` is computed live from AGENT_LIVE_SINCE.
 export const HERO_PROOF = [
-  ['1,700+', 'automated tests in one solo project'],
+  ['1,800+', 'automated tests in one solo project'],
   ['476', 'game levels across Python and JavaScript'],
   ['1', 'paying client, site live in production'],
 ];
@@ -50,8 +50,8 @@ export const FLAGSHIPS = [
       'Offline-first: progress is local by default, with optional cross-device sync through Supabase magic-link or one-time-code sign-in.',
     ],
     decision: 'Untrusted learner code never touches a server. JavaScript runs in isolated Web Workers; Python runs in Pyodide (WebAssembly) with per-run memory isolation and an interrupt buffer that kills runaway loops.',
-    numbers: [['Levels', '476 + 26 side-quest'], ['Automated tests', '1,700+'], ['Server-side execution', 'None']],
-    proof: '1,700+ automated tests, including one that solves every level in both languages, Playwright e2e and security suites, and a CI check that fails the build on forbidden DOM and storage sinks.',
+    numbers: [['Levels', '476 + 26 side-quest'], ['Automated tests', '1,800+'], ['Server-side execution', 'None']],
+    proof: '1,800+ automated tests, including one that solves every level in both languages, Playwright e2e and security suites, and a CI check that fails the build on forbidden DOM and storage sinks.',
     stack: 'TypeScript, React, Vite, Pyodide, Web Workers, Supabase, Playwright, Vitest',
     links: [{ label: 'Read the code', href: 'https://github.com/WilliamWest223/codegames' }],
     note: 'Public mirror of a private dev repo. Not launched yet: custom domain and launch are pending.',
@@ -104,7 +104,7 @@ export const INDEX = [
   },
   {
     id: 'method-men', name: 'Interview Prep MM', meta: '5-person team · 2026', readout: [['tests', '300'], ['java', '11,829 lines'], ['commits', '209 (team)'], ['team', '5 people']],
-    body: 'Technical-interview practice platform, CSCE 247. I authored the core domain model the team built on; my JUnit suites caught three real defects before the demo. 300 tests, 11,829 lines of Java, 209 team commits.',
+    body: 'Technical-interview practice platform, CSCE 247. I wrote most of the User class, about 2,400 of the 7,900 main lines of Java, 49 of the 300 tests, and the driver that ran our five demo scenarios.',
     links: [{ label: 'Watch demo', href: 'https://youtu.be/7nblbT_5eB0' }, { label: 'Code', href: 'https://github.com/WilliamWest223/method_men_interview_prep' }],
   },
   {
@@ -151,7 +151,7 @@ export const COURSES = [
 
 // Newest first.
 export const TIMELINE = [
-  ['Oct 2026', 'CodeGames', 'Browser sandbox for learning Python and JavaScript, 1,700+ tests'],
+  ['Oct 2026', 'CodeGames', 'Browser sandbox for learning Python and JavaScript, 1,800+ tests'],
   ['Sep 2026', 'CalcTutor & ChemTutor', 'Drill apps for this semester’s Calc II and Chem'],
   ['Jul 2026', 'Lewis Lawn Care', 'First paid client site, shipped to production'],
   ['Apr 2026', 'Party Town + Jarvis', 'Web + mobile on one backend; the agent has run nightly since'],
